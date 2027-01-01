@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SNYFin: Privacy Policy</title>
+<meta name="description" content="What SNYFin stores, where it is kept, and how to delete it.">
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65; max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 5rem;
+    color: #1a1a1a; background: #fff;
+  }
+  @media (prefers-color-scheme: dark) { body { color: #e6e6e6; background: #131313; } a { color: #8ab4f8; } }
+  h1 { font-size: 1.9rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.25rem; margin-top: 2.5rem; border-bottom: 1px solid #8883; padding-bottom: .3rem; }
+  .updated { color: #767676; font-size: .92rem; margin-top: 0; }
+  .callout { border-left: 3px solid #ff5a1f; padding: .6rem 0 .6rem 1rem; margin: 1.5rem 0; background: #ff5a1f0f; }
+  code { background: #8882; padding: .12rem .35rem; border-radius: 3px; font-size: .9em; overflow-wrap: anywhere; }
+  ul { padding-left: 1.3rem; }
+  li { margin: .3rem 0; }
+  footer { margin-top: 3.5rem; padding-top: 1rem; border-top: 1px solid #8883; color: #767676; font-size: .9rem; }
+</style>
+</head>
+<body>
+
+<h1>SNYFin Privacy Policy</h1>
+<p class="updated">Last updated: 1 January 2027</p>
+
+<div class="callout">
+  <strong>In short:</strong> the salon's records stay on its own tablet and, if backup is turned on,
+  in its own Google account. They are never sent to us. SNYFin has no adverts and no usage tracking.
+</div>
+
+<h2>Who we are</h2>
+<p>
+  <a href="/snyfin/">SNYFin</a> ("the app") is a private Android app in which a hair salon records its
+  takings and expenses. Contact for privacy questions: <a href="mailto:redskyroad@gmail.com">redskyroad@gmail.com</a>
+</p>
+
+<h2>What the app stores</h2>
+<p>The salon types in everything the app stores:</p>
+<ul>
+  <li>clients' names and, if the salon adds them, phone numbers, email addresses and notes</li>
+  <li>visits: services, products bought, amounts and how they were paid</li>
+  <li>expenses, including rent, and the assistant's name, days worked and wages</li>
+</ul>
+<p>
+  The app also keeps its settings, the email address of the connected Google account and, if a PIN
+  is set, a scrambled form of it (a salted hash) instead of the PIN itself.
+</p>
+<p>All of this is kept in the app's private storage on the tablet.</p>
+
+<h2>Google user data</h2>
+<p>If the salon connects Google Drive, the app asks Google for two permissions:</p>
+<ul>
+  <li><code>https://www.googleapis.com/auth/drive.appdata</code>: a hidden folder in that Google
+      Drive that belongs to SNYFin. The app saves, lists, reads and deletes its own backups there. This
+      permission doesn't let it see any other file.</li>
+  <li><code>email</code>: the account's email address, used to show which account the backups go to
+      and to connect to it again.</li>
+</ul>
+<p>
+  The backups contain the records described above. They travel directly between the tablet and
+  Google over an encrypted connection (HTTPS). We run no server for the app, so we don't receive
+  them.
+</p>
+<p>
+  Separately, if Android's own backup is turned on in the tablet's settings, Android may also
+  include the app's data in the tablet's backup to Google.
+</p>
+
+<h2>Sharing</h2>
+<p>
+  We don't sell or share this information, use it for advertising, or read it. The only other
+  company involved is Google, which stores the backups in the salon's own account.
+</p>
+<p>
+  SNYFin's use and transfer of information received from Google APIs to any other app will adhere to
+  the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services
+  User Data Policy</a>, including the Limited Use requirements.
+</p>
+
+<h2>How long it is kept, and deleting it</h2>
+<ul>
+  <li><strong>On the tablet:</strong> until the salon deletes it. Uninstalling the app removes all of it.</li>
+  <li><strong>In Google Drive:</strong> the app keeps the 60 most recent backups and deletes older
+      ones. Something deleted in the app can remain in earlier backups until those are deleted too.</li>
+  <li><strong>To delete all backups:</strong> on a computer, open Google Drive, then
+      Settings → Manage apps → SNYFin → Options → Delete hidden app data.</li>
+  <li><strong>To remove the app's access:</strong> use
+      <a href="https://myaccount.google.com/connections">your Google Account's third-party connections</a>.</li>
+</ul>
+<p>
+  If you are a client of the salon and want to see, correct or delete what it has recorded about you,
+  please ask the salon. We don't have access to its records.
+</p>
+
+<h2>Changes to this policy</h2>
+<p>If what the app stores or why it does so changes, this page and its date will be updated.</p>
+
+<footer>SNYFin Privacy Policy · Last updated 1 January 2027 · <a href="mailto:redskyroad@gmail.com">redskyroad@gmail.com</a></footer>
+</body>
+</html>
